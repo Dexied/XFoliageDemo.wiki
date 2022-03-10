@@ -1,0 +1,1 @@
+If you want access to other versions of the plugin that are not on the UE Marketplace, please write to Discord: [DEXIED system](https://discord.gg/bGVnpkV)
