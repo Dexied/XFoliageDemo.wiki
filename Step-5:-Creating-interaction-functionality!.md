@@ -5,3 +5,10 @@
 To interact with foliage using the "XFoliageInterface" you need to call the "XFoliageInteract" function inside your character. Here's an example of how I used this function in a demo project. You can download the demo project to learn more!
 
 ![image](https://user-images.githubusercontent.com/33525453/158081498-6365d15f-603d-4cb1-8048-e43c5f6cf587.png)
+
+
+![line](https://user-images.githubusercontent.com/33525453/158081452-bec16874-84e4-49f5-a4e0-e4b875dc6176.png)
+
+If you want to damage foliage, you must call "XFoliageDamage". Here's an example of how I used this function in a demo project. You can download the demo project to learn more!
+
+![image](https://user-images.githubusercontent.com/33525453/158081618-baaa6e85-01c5-4901-975d-e1c4940c06bc.png)
