@@ -24,4 +24,9 @@ All the settings look like this:
 
 Category "Rules"
 
-![image](https://user-images.githubusercontent.com/33525453/158077009-083e827f-64f5-4737-b1fd-6f221084c258.png)
+![image](https://user-images.githubusercontent.com/33525453/158077136-7c3c6542-d1ee-4378-ade6-062b36b45f47.png)
+
+> * [Array] **FindPlaceObjectTypes** - Specify on which object channels the foliage will be generated after clicking RecreateFoliage.
+> * [bool] **IgnoreLandscape** - If enabled, foliage will not be generated on the landscape.
+> * [bool] **IgnoreStaticMesh** - If enabled, foliage will not be generated on the static mesh.
+> * [bool] **IgnoreSkeletalMesh** - If enabled, foliage will not be generated on the skeletal mesh.
