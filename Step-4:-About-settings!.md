@@ -53,3 +53,12 @@ Category "Effects"
 > * [FXSystemAsset] **HideFXSystemAsset** - Select the effect that will spawn when the instance disappears. (Niagara Support).
 > * [SoundBase] **HideSoundBase** - Specify the sound that will be played at the location of the instance when it disappears.
 
+![line](https://user-images.githubusercontent.com/33525453/158077643-39594f0b-7ff3-4ba5-8acf-ea3017556927.png)
+
+Category "Interface"
+
+![image](https://user-images.githubusercontent.com/33525453/158077937-65f9702c-7815-4b47-8068-70d4df300b02.png)
+
+> * [bool] **EnableDefaultXFoliageInteract** - If enabled, the object will disappear by default if it is interacted with via an interface (the "XFoliageInteract" function).
+> * [bool] **EnableDefaultXFoliageDamage** - If enabled, the object will disappear by default if it takes damage with the interface (the "XFoliageDamage" function). If you use "**XFoliageMiningActor**" instead of "**XFoliageActor**", the foliage will disappear only if the health of the instance is less than or equal to 0.
+> * [Text] **DefaultXFoliageName** - Specify the default name you get if you call "GetXFoliageName".
