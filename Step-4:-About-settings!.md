@@ -56,7 +56,7 @@ Category "Effects"
 ![line](https://user-images.githubusercontent.com/33525453/158077643-39594f0b-7ff3-4ba5-8acf-ea3017556927.png)
 
 Category "Interface"
-
+This category is optional because you can rewrite any of these interfaces. To do this, create a blueprint class from the "**XFoliageActor**".
 ![image](https://user-images.githubusercontent.com/33525453/158077937-65f9702c-7815-4b47-8068-70d4df300b02.png)
 
 > * [bool] **EnableDefaultXFoliageInteract** - If enabled, the object will disappear by default if it is interacted with via an interface (the "XFoliageInteract" function).
