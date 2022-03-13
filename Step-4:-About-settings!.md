@@ -64,3 +64,13 @@ This category is optional because you can rewrite any of these interfaces. To do
 > * [bool] **EnableDefaultXFoliageInteract** - If enabled, the object will disappear by default if it is interacted with via an interface (the "XFoliageInteract" function).
 > * [bool] **EnableDefaultXFoliageDamage** - If enabled, the object will disappear by default if it takes damage with the interface (the "XFoliageDamage" function). If you use "**XFoliageMiningActor**" instead of "**XFoliageActor**", the foliage will disappear only if the health of the instance is less than or equal to 0.
 > * [Text] **DefaultXFoliageName** - Specify the default name you get if you call "GetXFoliageName".
+
+
+![line](https://user-images.githubusercontent.com/33525453/158077643-39594f0b-7ff3-4ba5-8acf-ea3017556927.png)
+
+Category "Instances"
+
+![image](https://user-images.githubusercontent.com/33525453/158078336-a9da17bf-a8e2-484b-8c20-57f4c1fc5c10.png)
+
+> * [Array] **FoliageInstancesTransforms** - This is where the generated instances positions are stored. The array must contain no more than 255 elements. If you want to add a new instance to your "**XFoliageActor**", simply add a new value to this array!
+
