@@ -17,7 +17,7 @@ If you want to damage foliage, you must call "**XFoliageDamage**". Here's an exa
 
 You don't have to use these functions and interface, you can create your own interface or your own functions inside the "**XFoliageActor**".
 
-Here is an example of how you can modify or create your own functions. This snippet is taken from a demo project. Find "**BP_XFoliagePlantsActor **" and open it to see more!
+Here is an example of how you can modify or create your own functions. This snippet is taken from a demo project. Find "**BP_XFoliagePlantsActor**" and open it to see more!
 
 ![image](https://user-images.githubusercontent.com/33525453/158081705-6b53a309-d5cf-4def-8c86-0a2c5dce37dc.png)
 
