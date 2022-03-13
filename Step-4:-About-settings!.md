@@ -57,7 +57,7 @@ Category "Effects"
 
 Category "Interface"
 
-This category is optional because you can rewrite any of these interfaces. To do this, create a blueprint class from the "**XFoliageActor**".
+This category is optional because you can rewrite any of these interfaces. To do this, create a blueprint class from the "**XFoliageActor**". Alternatively, you can choose not to use this interface at all and use your interface instead or create your own functions or events
 
 ![image](https://user-images.githubusercontent.com/33525453/158077937-65f9702c-7815-4b47-8068-70d4df300b02.png)
 
