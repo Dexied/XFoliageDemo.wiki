@@ -37,4 +37,14 @@ Category "Rules"
 
 ![image](https://user-images.githubusercontent.com/33525453/158077302-6bef948a-ebb7-4650-aaa2-a14ae2af43c2.png)
 
-> * [float] **BlockDetectRadius** - radius in which to check for "**BlockRespawnActorClasses**" objects. If there are objects from the "**BlockRespawnActorClasses**" list in this radius, the foliage will not respawn in this place.
+> * [float] **BlockDetectRadius** - Radius in which to check for "**BlockRespawnActorClasses**" objects. If there are objects from the "**BlockRespawnActorClasses**" list in this radius, the foliage will not respawn in this place.
+> * [float] **BlockRespawnActorClasses** - Specify which classes will block foliage respawn.
+
+![line](https://user-images.githubusercontent.com/33525453/158077643-39594f0b-7ff3-4ba5-8acf-ea3017556927.png)
+
+Category "Effects"
+
+![image](https://user-images.githubusercontent.com/33525453/158077652-03962caf-228c-4083-9cfb-6fbd291a08b0.png)
+
+> * [bool] **EnableEffects** - If enabled, the selected effects will automatically spawn at the location of the instance when it appears or disappears! 
+> * [float] **FXSystemScaleMultiplier** - Effects size multiplier.
