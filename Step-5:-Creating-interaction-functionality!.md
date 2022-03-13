@@ -21,3 +21,9 @@ Here is an example of how you can modify or create your own functions. This snip
 
 ![image](https://user-images.githubusercontent.com/33525453/158081705-6b53a309-d5cf-4def-8c86-0a2c5dce37dc.png)
 
+
+![line](https://user-images.githubusercontent.com/33525453/158081452-bec16874-84e4-49f5-a4e0-e4b875dc6176.png)
+
+![image](https://user-images.githubusercontent.com/33525453/158081797-f438a62c-31da-4c22-a7f3-d6e82bc1a32a.png)
+
+
