@@ -28,7 +28,7 @@ You can also overwrite events that are triggered when foliage disappear or appea
 
 > * Event **OnShowInstance** - The event is triggered when foliage should appear! Be sure to call the Parent "OnShowInstance" function if you want foliage to appear. You can also write your own appearance of foliage if you want to improve the system (for example, to make it disappear or appear smoothly)! By default, "**WithEffects**" will be equal to "**EnableEffects**", which is in the "**XFoliageActor**" setting. You can also disable "**WithEffects**" when calling the Parent (OnShowInstance) function, in which case the effects will not appear if "**WithEffects = false**" and will appear if "**WithEffects = true**"!
 
-> * Event **OnShowInstance** - This function is identical to "**OnShowInstance**", but is triggered when the foliage disappears!
+> * Event **OnHideInstance** - This function is identical to "**OnShowInstance**", but is triggered when the foliage disappears!
 ![image](https://user-images.githubusercontent.com/33525453/158081797-f438a62c-31da-4c22-a7f3-d6e82bc1a32a.png)
 
 
