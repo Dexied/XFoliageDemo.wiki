@@ -23,4 +23,8 @@ Set your static mesh, choose a max instance count and click on the "Recreate Fol
 ![4s](https://user-images.githubusercontent.com/33525453/158076195-54a3408c-bdf1-4159-9f2c-d4f16f998f8f.png)
 
 
+By clicking on an instance point, you can move, rotate, or resize it.
+
+![5s](https://user-images.githubusercontent.com/33525453/158076324-51437267-6657-45ae-a370-f431f7a357ed.png)
+
 
