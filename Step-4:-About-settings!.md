@@ -10,3 +10,10 @@ All the settings look like this:
 * [Button] **RecreateFoliage** - After clicking this button, your foliage will be generated anew. 
 * [uint8] **MaxInstanceCount** - Specify the maximum number of instances to be generated after clicking RecreateFoliage.
 * [float] **MaxSpawnRadius** - Specify the maximum distance for generating instances.
+* [int32] **InitialSeed** - You can specify any number here. By changing it, you will get different positions of instances when generating foliage.
+* [float] **MinScale** - Minimum size of the instance during generation foliage.
+* [float] **MaxScale** - Maximum size of the instance during generation foliage.
+* [bool] **AlignToNormal** - If enabled, the instance will be rotated relative to the surface during generation foliage.
+* [bool] **RandomPitch** - If enabled, the rotation of the instance along the Pitch axis will be random. If "**AlignToNormal**" is enabled, this option will not work.
+* [bool] **RandomYaw** - If enabled, the rotation of the instance along the Yaw axis will be random. If "**AlignToNormal**" is enabled, this option will not work.
+* [bool] **RandomRoll** - If enabled, the rotation of the instance along the Roll axis will be random. If "**AlignToNormal**" is enabled, this option will not work.
