@@ -48,3 +48,8 @@ Category "Effects"
 
 > * [bool] **EnableEffects** - If enabled, the selected effects will automatically spawn at the location of the instance when it appears or disappears! 
 > * [float] **FXSystemScaleMultiplier** - Effects size multiplier.
+> * [FXSystemAsset] **ShowFXSystemAsset** - Select the effect that will be spawned during the appearance of the instance. (Niagara Support).
+> * [SoundBase] **ShowSoundBase** - Specify the sound that will be played at the location of the instance when it appears.
+> * [FXSystemAsset] **HideFXSystemAsset** - Select the effect that will spawn when the instance disappears. (Niagara Support).
+> * [SoundBase] **HideSoundBase** - Specify the sound that will be played at the location of the instance when it disappears.
+
