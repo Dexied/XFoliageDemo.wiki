@@ -30,3 +30,11 @@ Category "Rules"
 > * [bool] **IgnoreLandscape** - If enabled, foliage will not be generated on the landscape.
 > * [bool] **IgnoreStaticMesh** - If enabled, foliage will not be generated on the static mesh.
 > * [bool] **IgnoreSkeletalMesh** - If enabled, foliage will not be generated on the skeletal mesh.
+
+![line](https://user-images.githubusercontent.com/33525453/158077297-58d3780f-e1e3-4246-b991-7a9ead32c3f6.png)
+
+Category "Rules"
+
+![image](https://user-images.githubusercontent.com/33525453/158077302-6bef948a-ebb7-4650-aaa2-a14ae2af43c2.png)
+
+> * [float] **BlockDetectRadius** - radius in which to check for "**BlockRespawnActorClasses**" objects. If there are objects from the "**BlockRespawnActorClasses**" list in this radius, the foliage will not respawn in this place.
