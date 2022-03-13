@@ -17,3 +17,5 @@ All the settings look like this:
 > * [bool] **RandomPitch** - If enabled, the rotation of the instance along the Pitch axis will be random. If "**AlignToNormal**" is enabled, this option will not work.
 > * [bool] **RandomYaw** - If enabled, the rotation of the instance along the Yaw axis will be random. If "**AlignToNormal**" is enabled, this option will not work.
 > * [bool] **RandomRoll** - If enabled, the rotation of the instance along the Roll axis will be random. If "**AlignToNormal**" is enabled, this option will not work.
+> * [float] **StartCullDistance** - Specify the distance at which the cull distance will start.
+> * [float] **EndCullDistance** - Specify the distance at which the cull distance will end.
