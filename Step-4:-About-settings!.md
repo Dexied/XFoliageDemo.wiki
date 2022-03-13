@@ -19,3 +19,9 @@ All the settings look like this:
 > * [bool] **RandomRoll** - If enabled, the rotation of the instance along the Roll axis will be random. If "**AlignToNormal**" is enabled, this option will not work.
 > * [float] **StartCullDistance** - Specify the distance at which the cull distance will start.
 > * [float] **EndCullDistance** - Specify the distance at which the cull distance will end.
+
+![line](https://user-images.githubusercontent.com/33525453/158077071-aaa31077-7840-4d8c-a788-699cbb20b05e.png)
+
+Category "Rules"
+
+![image](https://user-images.githubusercontent.com/33525453/158077009-083e827f-64f5-4737-b1fd-6f221084c258.png)
