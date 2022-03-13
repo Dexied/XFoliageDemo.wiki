@@ -2,4 +2,5 @@ As you have noticed, there are many other settings. You can find out more about 
 
 
 All the settings look like this:
+
 ![image](https://user-images.githubusercontent.com/33525453/158076395-07e15424-9a8c-4ef4-b403-158313c30ddd.png)
