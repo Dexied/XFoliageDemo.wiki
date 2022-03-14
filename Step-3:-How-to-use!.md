@@ -24,6 +24,7 @@ Find the "Details" panel and there you will see the settings for the "XFoliageAc
 ![line](https://user-images.githubusercontent.com/33525453/158077097-e965d7bc-52a1-412b-8b60-94e13a46b220.png)
 
 Set your static mesh, choose a max instance count and click on the "Recreate Foliage" button.
+_**IMPORTANT**_: If you want to place foliage on "**StaticMesh**" be sure to disable the "**IgnoreStaticMesh**" option (**Category: Rules**)
 
 ![4s](https://user-images.githubusercontent.com/33525453/158076195-54a3408c-bdf1-4159-9f2c-d4f16f998f8f.png)
 
