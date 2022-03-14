@@ -11,3 +11,14 @@ So, find "**XFoliageManager**" in the "**PlaceActors**" panel. Afterwards, drag 
 You can now see the settings in the "Detailts" panel.
 
 ![2ss](https://user-images.githubusercontent.com/33525453/158243363-13f90764-fd69-494d-8b30-a7fc7f59bb02.png)
+
+![line](https://user-images.githubusercontent.com/33525453/158243510-d7cab14a-f930-4721-b8ff-1ca0c5f8b73a.png)
+
+Now let's take a closer look at the respawn settings!
+
+![image](https://user-images.githubusercontent.com/33525453/158243534-1d924d88-e80d-418d-a3fa-b847dcc010bd.png)
+
+> * [float] **RespawnInterval** - This is the time after which the respawn will be triggered (in seconds). It is desirable to specify different times for different "**XFoliageManager**". This value is usually greater than 100.
+
+> * [array] **FoliageActors** - Specify here which "**XFoliageActor**" will automatically respawn.
+
