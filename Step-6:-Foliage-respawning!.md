@@ -19,6 +19,7 @@ Now let's take a closer look at the respawn settings!
 ![image](https://user-images.githubusercontent.com/33525453/158243534-1d924d88-e80d-418d-a3fa-b847dcc010bd.png)
 
 > * [float] **RespawnInterval** - This is the time after which the respawn will be triggered (in seconds). It is desirable to specify different times for different "**XFoliageManager**". This value is usually greater than 100.
-
 > * [array] **FoliageActors** - Specify here which "**XFoliageActor**" will automatically respawn.
+> * [uint8] **PerFoliageRespawnCount** - Specify the maximum amount that can be respawned for one "**XFoliageActor**".
+> * [uint8] **MaxRespawnCount** - Specify the maximum amount that can be respawned for all "**XFoliageActors**". Respawn will automatically stop if the amount of respawned foliage exceeds this number. By adjusting the "**PerFoliageRespawnCount**" and "**MaxRespawnCount**" values, you will get the best performance when respawning foliage.
 
