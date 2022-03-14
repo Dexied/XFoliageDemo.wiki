@@ -31,4 +31,10 @@ You can also overwrite events that are triggered when foliage disappear or appea
 > * Event **OnHideInstance** - This function is identical to "**OnShowInstance**", but is triggered when the foliage disappears!
 ![image](https://user-images.githubusercontent.com/33525453/158081797-f438a62c-31da-4c22-a7f3-d6e82bc1a32a.png)
 
+![line](https://user-images.githubusercontent.com/33525453/158246187-b84d5562-d582-4a5b-83d0-cf522c35d138.png)
+
+Here's a list of basic functions you can use to show or hide foliage. These functions already contain the network part, so they have to be called on the server side.
+
+![image](https://user-images.githubusercontent.com/33525453/158246193-2dbe36ad-feb1-47f7-adb2-d77835c4a0bf.png)
+
 
