@@ -1,3 +1,5 @@
+"In UE-5.1.0 this interface was removed because most users can create their own interaction functionality using their own interfaces or functions. "
+
 "**XFoliageActor**" includes by default the "**XFoliageInterface**" interface, with which you can interact with foliage.
 
 ![line](https://user-images.githubusercontent.com/33525453/158081452-bec16874-84e4-49f5-a4e0-e4b875dc6176.png)
